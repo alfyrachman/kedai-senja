@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang Kami — Kedai Senja</title>
+    <meta
+      name="description"
+      content="Kenali Kedai Senja: kedai kopi kecil di Bandung yang bekerja langsung dengan petani kopi lokal sejak 2022."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23a85f2c'/%3E%3Cpath%20d='M9%2012h12v7a5%205%200%200%201-5%205h-2a5%205%200%200%201-5-5z'%20fill='none'%20stroke='%23fffdf9'%20stroke-width='2'%20stroke-linejoin='round'/%3E%3Cpath%20d='M21%2013h2a3%203%200%200%201%200%206h-2'%20fill='none'%20stroke='%23fffdf9'%20stroke-width='2'%20stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <meta name="theme-color" content="#f6f0e7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-loc">
+          <i data-lucide="map-pin"></i> Jl. Braga No. 45, Bandung
+        </p>
+        <div class="topbar-right">
+          <p><i data-lucide="clock"></i> Buka setiap hari · 08.00–22.00</p>
+          <p class="topbar-phone">
+            <i data-lucide="phone"></i> +62 812-3456-7890
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="container nav">
+        <a href="index.html" class="brand" aria-label="Kedai Senja — beranda">
+          <span class="brand-mark"><i data-lucide="coffee"></i></span>
+          <span class="brand-text">Kedai <em>Senja</em></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="index.html#home">Beranda</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#products">Makanan</a>
+          <a href="about.html" class="is-active">Tentang</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="search-toggle"
+            aria-label="Cari menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="search"></i>
+          </button>
+          <button
+            class="icon-btn cart-btn"
+            id="cart-toggle"
+            aria-label="Buka keranjang"
+            aria-expanded="false"
+          >
+            <i data-lucide="shopping-bag"></i>
+            <span class="cart-count" id="cart-count" hidden>0</span>
+          </button>
+          <a href="index.html#visit" class="btn btn-primary btn-sm nav-cta"
+            >Reservasi</a
+          >
+          <button
+            class="icon-btn menu-btn"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="search-panel" id="search-panel">
+        <div class="container search-inner">
+          <i data-lucide="search" class="search-icon"></i>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Cari kopi, roti, atau makanan..."
+            aria-label="Cari menu"
+            autocomplete="off"
+          />
+          <button class="icon-btn" id="search-close" aria-label="Tutup pencarian">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <div class="container search-results" id="search-results"></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Tentang kami</span>
+          <h1>Tempat singgah, bukan sekadar <em>kedai kopi.</em></h1>
+          <p>
+            Kedai Senja dimulai dari satu mesin espresso, dua cangkir, dan
+            keyakinan sederhana: kopi yang baik seharusnya bisa dinikmati siapa
+            saja, tanpa terburu-buru.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container story-grid">
+          <figure class="story-media reveal">
+            <img
+              src="img/header-bg.jpg.png"
+              alt="Identitas visual Kedai Senja dengan cangkir kopi dan tulisan ESTD 2022"
+              width="640"
+              height="427"
+              loading="lazy"
+            />
+            <figcaption>Kedai Senja · Bandung</figcaption>
+            <div class="story-badge">
+              <strong>2022</strong>
+              <span>Sejak</span>
+            </div>
+          </figure>
+
+          <div class="story-copy reveal">
+            <span class="eyebrow">Awal mula</span>
+            <h2>Kopi yang jujur, ruang yang <em>tenang.</em></h2>
+            <p>
+              Kami membuka pintu pertama kali di sebuah ruko kecil di Jalan
+              Braga. Awalnya hanya untuk teman-teman yang ingin ngopi setelah
+              kerja. Lama-lama, kursi bertambah, obrolan memanjang, dan Kedai
+              Senja tumbuh jadi tempat orang berhenti sejenak.
+            </p>
+            <p>
+              Sampai hari ini, kami tetap menjaga hal yang sama: biji kopi
+              pilihan, seduhan yang tidak terburu-buru, dan harga yang masuk akal
+              untuk kopi berkualitas.
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-icon"><i data-lucide="leaf"></i></span>
+                <div>
+                  <h3>Langsung dari petani</h3>
+                  <p>Kami membeli biji dari petani yang kami kenal.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="flame"></i></span>
+                <div>
+                  <h3>Sangrai mingguan</h3>
+                  <p>Batch kecil agar rasa tetap segar.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <span class="eyebrow">Yang kami jaga</span>
+              <h2>Tiga hal yang tidak kami kompromikan.</h2>
+            </div>
+          </div>
+
+          <div class="values">
+            <article class="value-card reveal">
+              <span class="feature-icon"><i data-lucide="leaf"></i></span>
+              <h3>Biji yang jujur</h3>
+              <p>
+                Kami memilih biji berdasarkan rasa, bukan tren. Setiap batch
+                dicicipi sebelum masuk ke menu.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="feature-icon"><i data-lucide="coffee"></i></span>
+              <h3>Ruang yang tenang</h3>
+              <p>
+                Musik tidak terlalu keras, meja tidak terlalu rapat. Kamu bisa
+                kerja, membaca, atau sekadar diam.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="feature-icon"><i data-lucide="heart"></i></span>
+              <h3>Harga yang wajar</h3>
+              <p>
+                Kopi bagus tidak harus mahal. Kami menjaga harga tetap ramah
+                untuk pelajar dan pekerja.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container story-grid">
+          <div class="story-copy reveal">
+            <span class="eyebrow">Perjalanan</span>
+            <h2>Sedikit demi sedikit, <em>bertambah hangat.</em></h2>
+            <ol class="timeline">
+              <li>
+                <span class="year">2022</span>
+                <h3>Pintu pertama dibuka</h3>
+                <p>Ruko kecil di Braga, satu mesin espresso, dan enam kursi.</p>
+              </li>
+              <li>
+                <span class="year">2023</span>
+                <h3>Mulai menyangrai sendiri</h3>
+                <p>Kami membeli roaster kecil dan mulai bereksperimen profil rasa.</p>
+              </li>
+              <li>
+                <span class="year">2025</span>
+                <h3>Ruang senja yang lebih luas</h3>
+                <p>Menambah area bar dan sudut baca untuk pelanggan setia.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="story-media reveal">
+            <img
+              src="img/menu/biscofafogato.jpg"
+              alt="Biscoff affogato khas Kedai Senja"
+              width="300"
+              height="300"
+              loading="lazy"
+            />
+            <figcaption>Salah satu menu favorit sepanjang tahun</figcaption>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>Mampir sore ini?</h2>
+              <p>
+                Pesan meja dulu supaya kami bisa menyiapkan tempat favoritmu, atau
+                langsung datang dan pilih kursi sendiri.
+              </p>
+            </div>
+            <a href="contact.html" class="btn btn-primary"
+              >Hubungi kami <i data-lucide="arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-mark"><i data-lucide="coffee"></i></span>
+            <span class="brand-text">Kedai <em>Senja</em></span>
+          </a>
+          <p>
+            Kopi, roti, dan cerita di bawah senja. Dibuat pelan di Bandung sejak
+            2022.
+          </p>
+          <div class="socials">
+            <a
+              href="https://instagram.com/kedaisenja"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram Kedai Senja"
+              ><i data-lucide="instagram"></i
+            ></a>
+            <a
+              href="https://facebook.com/kedaisenja"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook Kedai Senja"
+              ><i data-lucide="facebook"></i
+            ></a>
+            <a href="mailto:halo@kedaisenja.id" aria-label="Email Kedai Senja"
+              ><i data-lucide="mail"></i
+            ></a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Jelajahi</h3>
+          <ul>
+            <li><a href="index.html#home">Beranda</a></li>
+            <li><a href="index.html#menu">Menu kopi</a></li>
+            <li><a href="index.html#products">Makanan</a></li>
+            <li><a href="about.html">Tentang kami</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Kunjungi</h3>
+          <ul>
+            <li>Jl. Braga No. 45</li>
+            <li>Bandung, Jawa Barat</li>
+            <li>Setiap hari</li>
+            <li>08.00 – 22.00 WIB</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Kontak</h3>
+          <ul class="footer-contact">
+            <li>
+              <i data-lucide="phone"></i>
+              <a href="tel:+6281234567890">+62 812-3456-7890</a>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <a href="mailto:halo@kedaisenja.id">halo@kedaisenja.id</a>
+            </li>
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>Bandung, Indonesia</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Kedai Senja. Dibuat dengan hati di Bandung.</p>
+        <p>Bandung, Indonesia</p>
+      </div>
+    </footer>
+
+    <div class="drawer-overlay" id="cart-overlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-hidden="true"
+      aria-label="Keranjang belanja"
+    >
+      <div class="cart-head">
+        <div>
+          <span class="eyebrow">Pesananmu</span>
+          <h2>Keranjang</h2>
+        </div>
+        <button class="icon-btn" id="cart-close" aria-label="Tutup keranjang">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="cart-body" id="cart-items"></div>
+      <div class="cart-foot">
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">Rp 0</strong>
+        </div>
+        <p class="cart-note">
+          Harga belum termasuk pajak. Pembayaran di kasir atau saat pengantaran.
+        </p>
+        <button class="btn btn-primary btn-block" id="checkout-btn">
+          Lanjut ke pembayaran <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="modal-overlay" id="product-modal" aria-hidden="true">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="icon-btn modal-close" id="modal-close" aria-label="Tutup detail">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow" id="modal-cat">Kopi</span>
+          <h2 id="modal-title">Nama produk</h2>
+          <div class="modal-rating" id="modal-rating"></div>
+          <p id="modal-desc"></p>
+          <div class="modal-price" id="modal-price"></div>
+          <button class="btn btn-primary btn-block modal-add" id="modal-add">
+            Tambah ke keranjang <i data-lucide="shopping-bag"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <button class="back-top" id="back-top" aria-label="Kembali ke atas">
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

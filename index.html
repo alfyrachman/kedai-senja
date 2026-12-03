@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kedai Senja — Kopi & Roti di Bawah Senja</title>
+    <meta
+      name="description"
+      content="Kedai Senja meracik biji kopi lokal pilihan, roti hangat, dan ruang untuk berhenti sejenak di Bandung. Buka setiap hari 08.00–22.00."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23a85f2c'/%3E%3Cpath%20d='M9%2012h12v7a5%205%200%200%201-5%205h-2a5%205%200%200%201-5-5z'%20fill='none'%20stroke='%23fffdf9'%20stroke-width='2'%20stroke-linejoin='round'/%3E%3Cpath%20d='M21%2013h2a3%203%200%200%201%200%206h-2'%20fill='none'%20stroke='%23fffdf9'%20stroke-width='2'%20stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <meta name="theme-color" content="#f6f0e7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-loc">
+          <i data-lucide="map-pin"></i> Jl. Braga No. 45, Bandung
+        </p>
+        <div class="topbar-right">
+          <p><i data-lucide="clock"></i> Buka setiap hari · 08.00–22.00</p>
+          <p class="topbar-phone">
+            <i data-lucide="phone"></i> +62 812-3456-7890
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="container nav">
+        <a href="index.html" class="brand" aria-label="Kedai Senja — beranda">
+          <span class="brand-mark"><i data-lucide="coffee"></i></span>
+          <span class="brand-text">Kedai <em>Senja</em></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="index.html#home" class="is-active">Beranda</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#products">Makanan</a>
+          <a href="about.html">Tentang</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="search-toggle"
+            aria-label="Cari menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="search"></i>
+          </button>
+          <button
+            class="icon-btn cart-btn"
+            id="cart-toggle"
+            aria-label="Buka keranjang"
+            aria-expanded="false"
+          >
+            <i data-lucide="shopping-bag"></i>
+            <span class="cart-count" id="cart-count" hidden>0</span>
+          </button>
+          <a href="index.html#visit" class="btn btn-primary btn-sm nav-cta"
+            >Reservasi</a
+          >
+          <button
+            class="icon-btn menu-btn"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="search-panel" id="search-panel">
+        <div class="container search-inner">
+          <i data-lucide="search" class="search-icon"></i>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Cari kopi, roti, atau makanan..."
+            aria-label="Cari menu"
+            autocomplete="off"
+          />
+          <button class="icon-btn" id="search-close" aria-label="Tutup pencarian">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <div class="container search-results" id="search-results"></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Sejak 2022 · Bandung</span>
+            <h1>Senja lebih hangat dengan <em>secangkir kopi.</em></h1>
+            <p class="hero-lead">
+              Kami meracik biji lokal pilihan menjadi kopi yang jujur, ditemani
+              roti hangat dan ruang untuk berhenti sejenak dari riuh hari.
+            </p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary"
+                >Jelajahi menu <i data-lucide="arrow-right"></i
+              ></a>
+              <a href="#visit" class="btn btn-outline">Reservasi meja</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>12+</strong>
+                <span>Varian kopi</span>
+              </div>
+              <div>
+                <strong>100%</strong>
+                <span>Biji lokal</span>
+              </div>
+              <div>
+                <strong>4.9</strong>
+                <span>Rating pelanggan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-frame">
+              <img
+                src="img/tentang-kami.jpg"
+                alt="Secangkir latte dengan latte art di atas meja kayu"
+                width="640"
+                height="427"
+              />
+            </div>
+            <div class="hero-badge">
+              <span class="badge-icon"><i data-lucide="clock"></i></span>
+              <div>
+                <strong>Buka hari ini</strong>
+                <span>08.00 – 22.00 WIB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>
+            Single Origin <em>•</em> Manual Brew <em>•</em> Slow Bar
+            <em>•</em> Fresh Pastry <em>•</em> Ruang Senja <em>•</em>
+          </span>
+          <span>
+            Single Origin <em>•</em> Manual Brew <em>•</em> Slow Bar
+            <em>•</em> Fresh Pastry <em>•</em> Ruang Senja <em>•</em>
+          </span>
+        </div>
+      </div>
+
+      <section class="section" id="about">
+        <div class="container story-grid">
+          <figure class="story-media reveal">
+            <img
+              src="img/header-bg.jpg.png"
+              alt="Identitas visual Kedai Senja dengan cangkir kopi dan tulisan ESTD 2022"
+              width="640"
+              height="427"
+              loading="lazy"
+            />
+            <figcaption>Identitas kami, tumbuh bersama senja</figcaption>
+            <div class="story-badge">
+              <strong>2022</strong>
+              <span>Sejak</span>
+            </div>
+          </figure>
+
+          <div class="story-copy reveal">
+            <span class="eyebrow">Cerita kami</span>
+            <h2>Dari biji pilihan, untuk <em>senja</em> yang lebih hangat.</h2>
+            <p>
+              Kedai Senja lahir dari kebiasaan sederhana: duduk, menyeruput kopi,
+              dan membiarkan hari melambat. Kami bekerja langsung dengan petani
+              kopi di Jawa Barat dan Sumatera untuk menghadirkan rasa yang jujur,
+              tanpa banyak campur tangan.
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-icon"><i data-lucide="leaf"></i></span>
+                <div>
+                  <h3>Biji lokal</h3>
+                  <p>Dipanen dari kebun pilihan dan disangrai mingguan.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="flame"></i></span>
+                <div>
+                  <h3>Roasting sendiri</h3>
+                  <p>Profil sangrai ringan sampai medium, konsisten.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="coffee"></i></span>
+                <div>
+                  <h3>Slow bar</h3>
+                  <p>Seduh manual satu per satu, sesuai seleramu.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="heart"></i></span>
+                <div>
+                  <h3>Dibuat hangat</h3>
+                  <p>Roti dan kopi disajikan saat kamu datang, bukan sebelum.</p>
+                </div>
+              </li>
+            </ul>
+
+            <a href="about.html" class="btn btn-outline"
+              >Baca selengkapnya <i data-lucide="arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <span class="eyebrow">Menu kopi</span>
+              <h2>Diracik pelan, disajikan hangat.</h2>
+              <p>
+                Dari espresso klasik sampai affogato yang manis. Pilih favoritmu,
+                atau minta barista meracik sesuatu yang baru.
+              </p>
+            </div>
+            <a href="#products" class="section-link"
+              >Lihat makanan <i data-lucide="arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="product-grid">
+            <article
+              class="product-card reveal"
+              data-id="espresso"
+              data-name="Espresso"
+              data-price="15000"
+              data-cat="Kopi"
+              data-rating="4.8"
+              data-reviews="214"
+              data-img="img/menu/espresso.jpg"
+              data-desc="Shot pekat dari biji Arabika Gayo dengan aroma cokelat gelap dan aftertaste manis."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/espresso.jpg"
+                  alt="Espresso dalam gelas kaca kecil"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-tag">Klasik</span>
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Espresso</h3>
+                  <span class="price">Rp 15.000</span>
+                </div>
+                <p class="product-desc">
+                  Shot pekat dari biji Arabika Gayo dengan aroma cokelat gelap.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Espresso"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="cappuccino"
+              data-name="Cappuccino"
+              data-price="18000"
+              data-cat="Kopi"
+              data-rating="4.9"
+              data-reviews="302"
+              data-img="img/menu/2.jpg"
+              data-desc="Espresso dengan susu steamed dan foam tebal yang lembut, seimbang antara kuat dan creamy."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/2.jpg"
+                  alt="Cappuccino dengan foam susu tebal"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-tag">Favorit</span>
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Cappuccino</h3>
+                  <span class="price">Rp 18.000</span>
+                </div>
+                <p class="product-desc">
+                  Espresso, susu steamed, dan foam tebal yang lembut.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.9</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Cappuccino"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="latte"
+              data-name="Caffè Latte"
+              data-price="20000"
+              data-cat="Kopi"
+              data-rating="4.8"
+              data-reviews="188"
+              data-img="img/menu/1.jpg"
+              data-desc="Perpaduan espresso dan susu segar dengan latte art di permukaannya. Lembut dan mudah dinikmati."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/1.jpg"
+                  alt="Caffè latte dalam cangkir putih"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Caffè Latte</h3>
+                  <span class="price">Rp 20.000</span>
+                </div>
+                <p class="product-desc">
+                  Perpaduan espresso dan susu segar dengan latte art.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Caffè Latte"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="macchiato"
+              data-name="Macchiato"
+              data-price="25000"
+              data-cat="Kopi"
+              data-rating="4.7"
+              data-reviews="96"
+              data-img="img/menu/machiato.jpg"
+              data-desc="Espresso dengan sesendok foam susu di atasnya. Kuat, ringkas, dan tidak bertele-tele."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/machiato.jpg"
+                  alt="Macchiato dalam gelas kaca"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Macchiato</h3>
+                  <span class="price">Rp 25.000</span>
+                </div>
+                <p class="product-desc">
+                  Espresso dengan sesendok foam susu, kuat dan ringkas.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.7</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Macchiato"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="affogato"
+              data-name="Biscoff Affogato"
+              data-price="28000"
+              data-cat="Kopi"
+              data-rating="4.9"
+              data-reviews="141"
+              data-img="img/menu/biscofafogato.jpg"
+              data-desc="Es krim vanila disiram espresso panas, ditaburi biskuit Lotus dan saus karamel."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/biscofafogato.jpg"
+                  alt="Biscoff affogato dengan es krim dan biskuit"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-tag">Baru</span>
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Biscoff Affogato</h3>
+                  <span class="price">Rp 28.000</span>
+                </div>
+                <p class="product-desc">
+                  Es krim vanila disiram espresso, ditaburi biskuit Lotus.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.9</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Biscoff Affogato"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="caramel-latte"
+              data-name="Caramel Latte"
+              data-price="35000"
+              data-cat="Kopi"
+              data-rating="4.8"
+              data-reviews="167"
+              data-img="img/menu/caramellatte.jpg"
+              data-desc="Latte manis dengan saus karamel buatan sendiri dan whipped cream lembut."
+            >
+              <div class="product-media">
+                <img
+                  src="img/menu/caramellatte.jpg"
+                  alt="Caramel latte dengan whipped cream"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Caramel Latte</h3>
+                  <span class="price">Rp 35.000</span>
+                </div>
+                <p class="product-desc">
+                  Latte manis dengan saus karamel buatan sendiri.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Caramel Latte"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="products">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <span class="eyebrow">Teman ngopi</span>
+              <h2>Roti dan camilan yang baru keluar dari oven.</h2>
+              <p>
+                Semua dibuat setiap pagi. Pas untuk sarapan, teman kerja, atau
+                sekadar mengganjal lapar sore.
+              </p>
+            </div>
+            <a href="#menu" class="section-link"
+              >Kembali ke kopi <i data-lucide="arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="product-grid food-grid">
+            <article
+              class="product-card reveal"
+              data-id="bagel"
+              data-name="Bagel"
+              data-price="45000"
+              data-original="60000"
+              data-cat="Makanan"
+              data-rating="4.8"
+              data-reviews="132"
+              data-img="img/products/bagel.jpeg"
+              data-desc="Bagel panggang dengan cream cheese lembut dan salmon asap, ditaburi daun bawang segar."
+            >
+              <div class="product-media">
+                <img
+                  src="img/products/bagel.jpeg"
+                  alt="Bagel dengan cream cheese dan salmon asap"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-tag">Best seller</span>
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Bagel</h3>
+                  <span class="price">Rp 45.000 <s>Rp 60.000</s></span>
+                </div>
+                <p class="product-desc">
+                  Bagel panggang, cream cheese, dan salmon asap.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Bagel"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="burger"
+              data-name="Burger & Fries"
+              data-price="30000"
+              data-original="45000"
+              data-cat="Makanan"
+              data-rating="4.7"
+              data-reviews="201"
+              data-img="img/products/burger%20and%20fries.jpeg"
+              data-desc="Beef patty juicy dengan keju leleh, saus rumahan, dan kentang goreng renyah."
+            >
+              <div class="product-media">
+                <img
+                  src="img/products/burger%20and%20fries.jpeg"
+                  alt="Burger dengan keju leleh dan kentang goreng"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Burger & Fries</h3>
+                  <span class="price">Rp 30.000 <s>Rp 45.000</s></span>
+                </div>
+                <p class="product-desc">
+                  Beef patty juicy, keju leleh, dan kentang goreng.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.7</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Burger & Fries"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="croissant"
+              data-name="Butter Croissant"
+              data-price="45000"
+              data-original="60000"
+              data-cat="Makanan"
+              data-rating="4.9"
+              data-reviews="178"
+              data-img="img/products/roissant.jpeg"
+              data-desc="Croissant butter berlapis dengan taburan gula halus. Renyah di luar, lembut di dalam."
+            >
+              <div class="product-media">
+                <img
+                  src="img/products/roissant.jpeg"
+                  alt="Butter croissant dengan taburan gula halus"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-tag">Favorit</span>
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Butter Croissant</h3>
+                  <span class="price">Rp 45.000 <s>Rp 60.000</s></span>
+                </div>
+                <p class="product-desc">
+                  Croissant butter berlapis, renyah di luar lembut di dalam.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.9</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Butter Croissant"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="product-card reveal"
+              data-id="sandwich"
+              data-name="Steak Sandwich"
+              data-price="35000"
+              data-original="50000"
+              data-cat="Makanan"
+              data-rating="4.8"
+              data-reviews="119"
+              data-img="img/products/sandwich.jpeg"
+              data-desc="Roti gandum dengan irisan daging, keju, dan sayuran segar. Cukup mengenyangkan untuk makan siang."
+            >
+              <div class="product-media">
+                <img
+                  src="img/products/sandwich.jpeg"
+                  alt="Steak sandwich dengan sayuran segar"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-body">
+                <div class="product-head">
+                  <h3>Steak Sandwich</h3>
+                  <span class="price">Rp 35.000 <s>Rp 50.000</s></span>
+                </div>
+                <p class="product-desc">
+                  Roti gandum, irisan daging, keju, dan sayuran segar.
+                </p>
+                <div class="product-foot">
+                  <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+                  <div class="product-actions">
+                    <button
+                      class="icon-btn icon-btn-sm"
+                      data-detail
+                      aria-label="Lihat detail Steak Sandwich"
+                    >
+                      <i data-lucide="eye"></i>
+                    </button>
+                    <button class="btn btn-primary btn-sm" data-add>
+                      Tambah
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-title">
+              <span class="eyebrow">Kata mereka</span>
+              <h2>Alasan orang kembali ke sini.</h2>
+            </div>
+          </div>
+
+          <div class="quote-grid">
+            <figure class="quote-card reveal">
+              <div class="quote-stars" aria-label="5 dari 5 bintang">
+                ★★★★★
+              </div>
+              <blockquote>
+                Kopinya konsisten, tempatnya tenang, dan croissant-nya selalu
+                hangat. Sudah jadi langganan tiap sore.
+              </blockquote>
+              <figcaption class="quote-author">
+                <span class="avatar">N</span>
+                <div>
+                  <strong>Nadia P.</strong>
+                  <span>Mahasiswa</span>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="quote-card reveal">
+              <div class="quote-stars" aria-label="5 dari 5 bintang">
+                ★★★★★
+              </div>
+              <blockquote>
+                Pelayanan ramah dan pilihan single origin-nya menarik. Cocok buat
+                kerja atau ngobrol lama tanpa merasa dikejar.
+              </blockquote>
+              <figcaption class="quote-author">
+                <span class="avatar">R</span>
+                <div>
+                  <strong>Rizky A.</strong>
+                  <span>Freelancer</span>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="quote-card reveal">
+              <div class="quote-stars" aria-label="5 dari 5 bintang">
+                ★★★★★
+              </div>
+              <blockquote>
+                Suasana senjanya juara. Duduk di dekat jendela sambil menikmati
+                caramel latte itu terapi murah.
+              </blockquote>
+              <figcaption class="quote-author">
+                <span class="avatar">S</span>
+                <div>
+                  <strong>Sarah M.</strong>
+                  <span>Desainer</span>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="visit">
+        <div class="container visit-grid">
+          <div class="visit-copy reveal">
+            <span class="eyebrow">Mampir</span>
+            <h2>Ada kursi kosong <em>untukmu.</em></h2>
+            <p>
+              Singgah sore ini, atau pesan meja untuk kumpul bareng teman. Kalau
+              ramai, kami siapkan tempat duduk di area bar.
+            </p>
+
+            <ul class="info-list">
+              <li>
+                <span class="feature-icon"><i data-lucide="map-pin"></i></span>
+                <div>
+                  <strong>Alamat</strong>
+                  <span>Jl. Braga No. 45, Bandung, Jawa Barat</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="clock"></i></span>
+                <div>
+                  <strong>Jam buka</strong>
+                  <span>Setiap hari · 08.00 – 22.00 WIB</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="phone"></i></span>
+                <div>
+                  <strong>Telepon</strong>
+                  <span>+62 812-3456-7890</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon"><i data-lucide="mail"></i></span>
+                <div>
+                  <strong>Email</strong>
+                  <span>halo@kedaisenja.id</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126748.56347862248!2d107.57311709235512!3d-6.903444341687889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6398252477f%3A0x146a1f93d3e815b2!2sBandung%2C%20Bandung%20City%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1672408575523!5m2!1sen!2sid"
+                title="Lokasi Kedai Senja di Bandung"
+                allowfullscreen=""
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <form class="booking-form reveal" id="booking-form">
+            <h3>Reservasi meja</h3>
+            <p>Isi detailnya, kami siapkan mejanya sebelum kamu datang.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="booking-nama">Nama</label>
+                <input
+                  type="text"
+                  id="booking-nama"
+                  name="nama"
+                  placeholder="Nama kamu"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="booking-hp">Nomor HP</label>
+                <input
+                  type="tel"
+                  id="booking-hp"
+                  name="hp"
+                  placeholder="08xx xxxx xxxx"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="booking-tanggal">Tanggal</label>
+                <input
+                  type="date"
+                  id="booking-tanggal"
+                  name="tanggal"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="booking-jam">Jam</label>
+                <input type="time" id="booking-jam" name="jam" required />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="booking-orang">Jumlah orang</label>
+                <select id="booking-orang" name="orang">
+                  <option>1 orang</option>
+                  <option>2 orang</option>
+                  <option>3 orang</option>
+                  <option>4 orang</option>
+                  <option>5 orang</option>
+                  <option>Lebih dari 5</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="booking-area">Area</label>
+                <select id="booking-area" name="area">
+                  <option>Indoor</option>
+                  <option>Outdoor</option>
+                  <option>Bar</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="booking-catatan">Catatan (opsional)</label>
+              <textarea
+                id="booking-catatan"
+                name="catatan"
+                placeholder="Misalnya: butuh meja dekat jendela"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Kirim reservasi <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-mark"><i data-lucide="coffee"></i></span>
+            <span class="brand-text">Kedai <em>Senja</em></span>
+          </a>
+          <p>
+            Kopi, roti, dan cerita di bawah senja. Dibuat pelan di Bandung sejak
+            2022.
+          </p>
+          <div class="socials">
+            <a
+              href="https://instagram.com/kedaisenja"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram Kedai Senja"
+              ><i data-lucide="instagram"></i
+            ></a>
+            <a
+              href="https://facebook.com/kedaisenja"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook Kedai Senja"
+              ><i data-lucide="facebook"></i
+            ></a>
+            <a href="mailto:halo@kedaisenja.id" aria-label="Email Kedai Senja"
+              ><i data-lucide="mail"></i
+            ></a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Jelajahi</h3>
+          <ul>
+            <li><a href="index.html#home">Beranda</a></li>
+            <li><a href="index.html#menu">Menu kopi</a></li>
+            <li><a href="index.html#products">Makanan</a></li>
+            <li><a href="about.html">Tentang kami</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Kunjungi</h3>
+          <ul>
+            <li>Jl. Braga No. 45</li>
+            <li>Bandung, Jawa Barat</li>
+            <li>Setiap hari</li>
+            <li>08.00 – 22.00 WIB</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Kontak</h3>
+          <ul class="footer-contact">
+            <li>
+              <i data-lucide="phone"></i>
+              <a href="tel:+6281234567890">+62 812-3456-7890</a>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <a href="mailto:halo@kedaisenja.id">halo@kedaisenja.id</a>
+            </li>
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>Bandung, Indonesia</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Kedai Senja. Dibuat dengan hati di Bandung.</p>
+        <p>Bandung, Indonesia</p>
+      </div>
+    </footer>
+
+    <div class="drawer-overlay" id="cart-overlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-hidden="true"
+      aria-label="Keranjang belanja"
+    >
+      <div class="cart-head">
+        <div>
+          <span class="eyebrow">Pesananmu</span>
+          <h2>Keranjang</h2>
+        </div>
+        <button class="icon-btn" id="cart-close" aria-label="Tutup keranjang">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="cart-body" id="cart-items"></div>
+      <div class="cart-foot">
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">Rp 0</strong>
+        </div>
+        <p class="cart-note">
+          Harga belum termasuk pajak. Pembayaran di kasir atau saat pengantaran.
+        </p>
+        <button class="btn btn-primary btn-block" id="checkout-btn">
+          Lanjut ke pembayaran <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+    </aside>
+
+    <div class="modal-overlay" id="product-modal" aria-hidden="true">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="icon-btn modal-close" id="modal-close" aria-label="Tutup detail">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow" id="modal-cat">Kopi</span>
+          <h2 id="modal-title">Nama produk</h2>
+          <div class="modal-rating" id="modal-rating"></div>
+          <p id="modal-desc"></p>
+          <div class="modal-price" id="modal-price"></div>
+          <button class="btn btn-primary btn-block modal-add" id="modal-add">
+            Tambah ke keranjang <i data-lucide="shopping-bag"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <button class="back-top" id="back-top" aria-label="Kembali ke atas">
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
